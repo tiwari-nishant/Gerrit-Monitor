@@ -1,34 +1,10 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-11-28 15:58:08 UTC
+**Generated:** 2026-11-29 16:00:33 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-11-26 to 2026-11-28 (2 days)
-**Total Changes:** 4
+**Period:** 2026-11-27 to 2026-11-29 (2 days)
+**Total Changes:** 0
 
 ---
-
-## 🔍 Open Changes Awaiting Review (3)
-
-### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
-- **Change #:** 97534
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-11-26 13:28:39.000000000
-
-### [Lock table columns and fix Event Logs buttons](https://gerrit.openbmc.org/c/94432)
-- **Change #:** 94432
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-11-26 12:13:35.000000000
-
-### [Overview: Add unit tests for network card](https://gerrit.openbmc.org/c/95768)
-- **Change #:** 95768
-- **Author:** Vijaysankar Ravi
-- **Updated:** 2026-11-26 02:45:23.000000000
-
-## ❌ Abandoned Changes (1)
-
-### [Fix ip delete issue](https://gerrit.openbmc.org/c/76038)
-- **Change #:** 76038
-- **Author:** seanzhangseu
-- **Updated:** 2026-11-26 08:05:37.000000000
 
 ---
 
