@@ -1,10 +1,22 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-11-29 16:00:33 UTC
+**Generated:** 2026-11-30 19:58:15 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-11-27 to 2026-11-29 (2 days)
-**Total Changes:** 0
+**Period:** 2026-11-28 to 2026-11-30 (2 days)
+**Total Changes:** 2
 
 ---
+
+## 🔍 Open Changes Awaiting Review (2)
+
+### [Network: Revert global network toggles when the save fails](https://gerrit.openbmc.org/c/97824)
+- **Change #:** 97824
+- **Author:** Nikhil Ashoka
+- **Updated:** 2026-11-30 17:36:39.000000000
+
+### [Add Tasks page under Logs](https://gerrit.openbmc.org/c/92370)
+- **Change #:** 92370
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-11-30 10:08:55.000000000
 
 ---
 
