@@ -1,22 +1,74 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-11-30 19:58:15 UTC
+**Generated:** 2026-12-02 04:00:20 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-11-28 to 2026-11-30 (2 days)
-**Total Changes:** 2
+**Period:** 2026-11-30 to 2026-12-02 (2 days)
+**Total Changes:** 11
 
 ---
 
-## 🔍 Open Changes Awaiting Review (2)
+## ✅ Merged Changes (3)
+
+### [Dumps: Show size in GB, MB, KB or bytes](https://gerrit.openbmc.org/c/96820)
+- **Change #:** 96820
+- **Author:** Vedangi Mittal
+- **Changes:** +12 / -3 lines
+- **Updated:** 2026-12-02 02:26:40.000000000
+
+### [Make Export All downloads valid .json files](https://gerrit.openbmc.org/c/94637)
+- **Change #:** 94637
+- **Author:** BillChanJabil
+- **Changes:** +4 / -12 lines
+- **Updated:** 2026-12-01 12:17:05.000000000
+
+### [Add Tasks page under Logs](https://gerrit.openbmc.org/c/92370)
+- **Change #:** 92370
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Changes:** +647 / -2 lines
+- **Updated:** 2026-12-01 07:00:48.000000000
+
+## 🔍 Open Changes Awaiting Review (7)
+
+### [Register StatusIcon in the firmware version cards](https://gerrit.openbmc.org/c/94623)
+- **Change #:** 94623
+- **Author:** BillChanJabil
+- **Updated:** 2026-12-02 01:33:50.000000000
+
+### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
+- **Change #:** 97704
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-01 15:14:40.000000000
+
+### [Security: Add noopener,noreferrer to SoL pop-out window](https://gerrit.openbmc.org/c/94726)
+- **Change #:** 94726
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-01 09:52:24.000000000
+
+### [Add design for webui-vue AI code-review skill](https://gerrit.openbmc.org/c/96315)
+- **Change #:** 96315
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-01 09:07:37.000000000
+
+### [network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
+- **Change #:** 94781
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-01 09:07:23.000000000
+
+### [Add AI PR review agent for webui-vue](https://gerrit.openbmc.org/c/93394)
+- **Change #:** 93394
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-01 09:06:22.000000000
 
 ### [Network: Revert global network toggles when the save fails](https://gerrit.openbmc.org/c/97824)
 - **Change #:** 97824
 - **Author:** Nikhil Ashoka
 - **Updated:** 2026-11-30 17:36:39.000000000
 
-### [Add Tasks page under Logs](https://gerrit.openbmc.org/c/92370)
-- **Change #:** 92370
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-11-30 10:08:55.000000000
+## 🚧 Work In Progress (1)
+
+### [Sensors: Add multi-chassis support with per-chassis tab](https://gerrit.openbmc.org/c/95491)
+- **Change #:** 95491
+- **Author:** Nikhil Ashoka
+- **Updated:** 2026-12-01 04:21:12.000000000
 
 ---
 
