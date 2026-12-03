@@ -1,7 +1,7 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-02 04:00:20 UTC
+**Generated:** 2026-12-03 08:42:27 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-11-30 to 2026-12-02 (2 days)
+**Period:** 2026-12-01 to 2026-12-03 (2 days)
 **Total Changes:** 11
 
 ---
@@ -27,6 +27,11 @@
 - **Updated:** 2026-12-01 07:00:48.000000000
 
 ## 🔍 Open Changes Awaiting Review (7)
+
+### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
+- **Change #:** 97534
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-03 04:42:23.000000000
 
 ### [Register StatusIcon in the firmware version cards](https://gerrit.openbmc.org/c/94623)
 - **Change #:** 94623
@@ -57,11 +62,6 @@
 - **Change #:** 93394
 - **Author:** Aravinth Sri Krishna Raja Raghavan
 - **Updated:** 2026-12-01 09:06:22.000000000
-
-### [Network: Revert global network toggles when the save fails](https://gerrit.openbmc.org/c/97824)
-- **Change #:** 97824
-- **Author:** Nikhil Ashoka
-- **Updated:** 2026-11-30 17:36:39.000000000
 
 ## 🚧 Work In Progress (1)
 
