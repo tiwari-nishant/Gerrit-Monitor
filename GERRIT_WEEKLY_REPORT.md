@@ -1,20 +1,12 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-04 15:41:01 UTC
+**Generated:** 2026-12-05 16:06:57 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-02 to 2026-12-04 (2 days)
-**Total Changes:** 5
+**Period:** 2026-12-03 to 2026-12-05 (2 days)
+**Total Changes:** 3
 
 ---
 
-## ✅ Merged Changes (1)
-
-### [Dumps: Show size in GB, MB, KB or bytes](https://gerrit.openbmc.org/c/96820)
-- **Change #:** 96820
-- **Author:** Vedangi Mittal
-- **Changes:** +12 / -3 lines
-- **Updated:** 2026-12-02 02:26:40.000000000
-
-## 🔍 Open Changes Awaiting Review (4)
+## 🔍 Open Changes Awaiting Review (3)
 
 ### [Remove unused ServerLedStore module](https://gerrit.openbmc.org/c/97668)
 - **Change #:** 97668
@@ -30,11 +22,6 @@
 - **Change #:** 97534
 - **Author:** Vedangi Mittal
 - **Updated:** 2026-12-03 04:42:23.000000000
-
-### [Register StatusIcon in the firmware version cards](https://gerrit.openbmc.org/c/94623)
-- **Change #:** 94623
-- **Author:** BillChanJabil
-- **Updated:** 2026-12-02 01:33:50.000000000
 
 ---
 
