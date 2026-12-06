@@ -1,27 +1,22 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-05 16:06:57 UTC
+**Generated:** 2026-12-06 16:09:17 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-03 to 2026-12-05 (2 days)
-**Total Changes:** 3
+**Period:** 2026-12-04 to 2026-12-06 (2 days)
+**Total Changes:** 2
 
 ---
 
-## 🔍 Open Changes Awaiting Review (3)
+## 🔍 Open Changes Awaiting Review (2)
+
+### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
+- **Change #:** 97534
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-06 06:40:39.000000000
 
 ### [Remove unused ServerLedStore module](https://gerrit.openbmc.org/c/97668)
 - **Change #:** 97668
 - **Author:** Nishant Tiwari
 - **Updated:** 2026-12-04 10:58:20.000000000
-
-### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
-- **Change #:** 94781
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-03 09:14:35.000000000
-
-### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
-- **Change #:** 97534
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-12-03 04:42:23.000000000
 
 ---
 
