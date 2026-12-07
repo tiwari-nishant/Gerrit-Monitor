@@ -1,22 +1,55 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-06 16:09:17 UTC
+**Generated:** 2026-12-07 20:31:22 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-04 to 2026-12-06 (2 days)
-**Total Changes:** 2
+**Period:** 2026-12-05 to 2026-12-07 (2 days)
+**Total Changes:** 8
 
 ---
 
-## 🔍 Open Changes Awaiting Review (2)
-
-### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
-- **Change #:** 97534
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-12-06 06:40:39.000000000
+## ✅ Merged Changes (1)
 
 ### [Remove unused ServerLedStore module](https://gerrit.openbmc.org/c/97668)
 - **Change #:** 97668
 - **Author:** Nishant Tiwari
-- **Updated:** 2026-12-04 10:58:20.000000000
+- **Changes:** +0 / -54 lines
+- **Updated:** 2026-12-07 04:33:18.000000000
+
+## 🔍 Open Changes Awaiting Review (7)
+
+### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
+- **Change #:** 97534
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-07 15:08:20.000000000
+
+### [Add AI PR review agent for webui-vue](https://gerrit.openbmc.org/c/93394)
+- **Change #:** 93394
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-07 09:29:56.000000000
+
+### [Add design for webui-vue AI code-review skill](https://gerrit.openbmc.org/c/96315)
+- **Change #:** 96315
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-07 09:28:54.000000000
+
+### [Security: Add noopener,noreferrer to SoL pop-out window](https://gerrit.openbmc.org/c/94726)
+- **Change #:** 94726
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-07 09:28:31.000000000
+
+### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
+- **Change #:** 94781
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-07 09:28:26.000000000
+
+### [Added Power page tests and a shared query error state](https://gerrit.openbmc.org/c/96400)
+- **Change #:** 96400
+- **Author:** Nikhil Ashoka
+- **Updated:** 2026-12-07 09:12:56.000000000
+
+### [Overview: Add unit tests for network card](https://gerrit.openbmc.org/c/95768)
+- **Change #:** 95768
+- **Author:** Vijaysankar Ravi
+- **Updated:** 2026-12-07 07:08:52.000000000
 
 ---
 
