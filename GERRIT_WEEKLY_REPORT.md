@@ -1,8 +1,8 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-07 20:31:22 UTC
+**Generated:** 2026-12-08 19:19:49 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-05 to 2026-12-07 (2 days)
-**Total Changes:** 8
+**Period:** 2026-12-06 to 2026-12-08 (2 days)
+**Total Changes:** 10
 
 ---
 
@@ -14,7 +14,17 @@
 - **Changes:** +0 / -54 lines
 - **Updated:** 2026-12-07 04:33:18.000000000
 
-## 🔍 Open Changes Awaiting Review (7)
+## 🔍 Open Changes Awaiting Review (9)
+
+### [Updated Reboot BMC Notification Messages](https://gerrit.openbmc.org/c/91086)
+- **Change #:** 91086
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-08 13:50:46.000000000
+
+### [Network: Revert global network toggles when the save fails](https://gerrit.openbmc.org/c/97824)
+- **Change #:** 97824
+- **Author:** Nikhil Ashoka
+- **Updated:** 2026-12-08 07:16:05.000000000
 
 ### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
 - **Change #:** 97534
