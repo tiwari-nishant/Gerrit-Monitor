@@ -1,8 +1,8 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-08 19:19:49 UTC
+**Generated:** 2026-12-09 22:05:53 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-06 to 2026-12-08 (2 days)
-**Total Changes:** 10
+**Period:** 2026-12-07 to 2026-12-09 (2 days)
+**Total Changes:** 12
 
 ---
 
@@ -14,7 +14,22 @@
 - **Changes:** +0 / -54 lines
 - **Updated:** 2026-12-07 04:33:18.000000000
 
-## 🔍 Open Changes Awaiting Review (9)
+## 🔍 Open Changes Awaiting Review (11)
+
+### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
+- **Change #:** 97534
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-09 14:55:24.000000000
+
+### [Lock table columns and fix Event Logs buttons](https://gerrit.openbmc.org/c/94432)
+- **Change #:** 94432
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-09 10:44:00.000000000
+
+### [docs: Update webui-vue offline build/SBOM design](https://gerrit.openbmc.org/c/96124)
+- **Change #:** 96124
+- **Author:** Jason Westover
+- **Updated:** 2026-12-09 09:01:13.000000000
 
 ### [Updated Reboot BMC Notification Messages](https://gerrit.openbmc.org/c/91086)
 - **Change #:** 91086
@@ -25,11 +40,6 @@
 - **Change #:** 97824
 - **Author:** Nikhil Ashoka
 - **Updated:** 2026-12-08 07:16:05.000000000
-
-### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
-- **Change #:** 97534
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-12-07 15:08:20.000000000
 
 ### [Add AI PR review agent for webui-vue](https://gerrit.openbmc.org/c/93394)
 - **Change #:** 93394
