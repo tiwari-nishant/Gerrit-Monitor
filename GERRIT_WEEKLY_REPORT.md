@@ -1,20 +1,22 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-09 22:05:53 UTC
+**Generated:** 2026-12-10 23:45:39 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-07 to 2026-12-09 (2 days)
-**Total Changes:** 12
+**Period:** 2026-12-08 to 2026-12-10 (2 days)
+**Total Changes:** 7
 
 ---
 
-## ✅ Merged Changes (1)
+## 🔍 Open Changes Awaiting Review (7)
 
-### [Remove unused ServerLedStore module](https://gerrit.openbmc.org/c/97668)
-- **Change #:** 97668
-- **Author:** Nishant Tiwari
-- **Changes:** +0 / -54 lines
-- **Updated:** 2026-12-07 04:33:18.000000000
+### [Overview: Add unit tests for network card](https://gerrit.openbmc.org/c/95768)
+- **Change #:** 95768
+- **Author:** Vijaysankar Ravi
+- **Updated:** 2026-12-10 17:55:57.000000000
 
-## 🔍 Open Changes Awaiting Review (11)
+### [Refactor Redfish API client](https://gerrit.openbmc.org/c/91267)
+- **Change #:** 91267
+- **Author:** Jason Westover
+- **Updated:** 2026-12-10 10:17:34.000000000
 
 ### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
 - **Change #:** 97534
@@ -40,36 +42,6 @@
 - **Change #:** 97824
 - **Author:** Nikhil Ashoka
 - **Updated:** 2026-12-08 07:16:05.000000000
-
-### [Add AI PR review agent for webui-vue](https://gerrit.openbmc.org/c/93394)
-- **Change #:** 93394
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-07 09:29:56.000000000
-
-### [Add design for webui-vue AI code-review skill](https://gerrit.openbmc.org/c/96315)
-- **Change #:** 96315
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-07 09:28:54.000000000
-
-### [Security: Add noopener,noreferrer to SoL pop-out window](https://gerrit.openbmc.org/c/94726)
-- **Change #:** 94726
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-07 09:28:31.000000000
-
-### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
-- **Change #:** 94781
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-07 09:28:26.000000000
-
-### [Added Power page tests and a shared query error state](https://gerrit.openbmc.org/c/96400)
-- **Change #:** 96400
-- **Author:** Nikhil Ashoka
-- **Updated:** 2026-12-07 09:12:56.000000000
-
-### [Overview: Add unit tests for network card](https://gerrit.openbmc.org/c/95768)
-- **Change #:** 95768
-- **Author:** Vijaysankar Ravi
-- **Updated:** 2026-12-07 07:08:52.000000000
 
 ---
 
