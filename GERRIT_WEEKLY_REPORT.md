@@ -1,8 +1,8 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-12 22:55:36 UTC
+**Generated:** 2026-12-13 22:37:40 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-10 to 2026-12-12 (2 days)
-**Total Changes:** 8
+**Period:** 2026-12-11 to 2026-12-13 (2 days)
+**Total Changes:** 7
 
 ---
 
@@ -20,7 +20,7 @@
 - **Changes:** +147 / -2 lines
 - **Updated:** 2026-12-11 06:32:51.000000000
 
-## 🔍 Open Changes Awaiting Review (6)
+## 🔍 Open Changes Awaiting Review (5)
 
 ### [Remove unused Vue CLI and webpack dependencies](https://gerrit.openbmc.org/c/98383)
 - **Change #:** 98383
@@ -46,11 +46,6 @@
 - **Change #:** 94781
 - **Author:** Aravinth Sri Krishna Raja Raghavan
 - **Updated:** 2026-12-11 12:15:41.000000000
-
-### [Refactor Redfish API client](https://gerrit.openbmc.org/c/91267)
-- **Change #:** 91267
-- **Author:** Jason Westover
-- **Updated:** 2026-12-10 10:17:34.000000000
 
 ---
 
