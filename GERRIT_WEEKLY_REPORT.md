@@ -1,51 +1,22 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-13 22:37:40 UTC
+**Generated:** 2026-12-15 03:14:03 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-11 to 2026-12-13 (2 days)
-**Total Changes:** 7
+**Period:** 2026-12-13 to 2026-12-15 (2 days)
+**Total Changes:** 2
 
 ---
 
-## ✅ Merged Changes (2)
+## 🔍 Open Changes Awaiting Review (2)
 
-### [Overview: Add unit tests for network card](https://gerrit.openbmc.org/c/95768)
-- **Change #:** 95768
-- **Author:** Vijaysankar Ravi
-- **Changes:** +94 / -5 lines
-- **Updated:** 2026-12-11 15:24:12.000000000
+### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
+- **Change #:** 97704
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-14 12:08:19.000000000
 
-### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
-- **Change #:** 97534
-- **Author:** Vedangi Mittal
-- **Changes:** +147 / -2 lines
-- **Updated:** 2026-12-11 06:32:51.000000000
-
-## 🔍 Open Changes Awaiting Review (5)
-
-### [Remove unused Vue CLI and webpack dependencies](https://gerrit.openbmc.org/c/98383)
-- **Change #:** 98383
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-11 15:28:45.000000000
-
-### [Add design for webui-vue AI code-review skill](https://gerrit.openbmc.org/c/96315)
-- **Change #:** 96315
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-11 12:17:06.000000000
-
-### [Security: Add noopener,noreferrer to SoL pop-out window](https://gerrit.openbmc.org/c/94726)
-- **Change #:** 94726
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-11 12:16:45.000000000
-
-### [Add AI PR review agent for webui-vue](https://gerrit.openbmc.org/c/93394)
-- **Change #:** 93394
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-11 12:15:47.000000000
-
-### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
-- **Change #:** 94781
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-11 12:15:41.000000000
+### [Fail CI if npm rewrites package-lock.json](https://gerrit.openbmc.org/c/95592)
+- **Change #:** 95592
+- **Author:** Jason Westover
+- **Updated:** 2026-12-14 08:08:22.000000000
 
 ---
 
