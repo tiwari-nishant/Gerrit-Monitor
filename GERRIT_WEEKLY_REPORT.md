@@ -1,17 +1,32 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-15 03:14:03 UTC
+**Generated:** 2026-12-16 02:48:52 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-13 to 2026-12-15 (2 days)
-**Total Changes:** 2
+**Period:** 2026-12-14 to 2026-12-16 (2 days)
+**Total Changes:** 5
 
 ---
 
-## 🔍 Open Changes Awaiting Review (2)
+## 🔍 Open Changes Awaiting Review (5)
+
+### [Lock table columns](https://gerrit.openbmc.org/c/94432)
+- **Change #:** 94432
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-15 18:00:37.000000000
 
 ### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
 - **Change #:** 97704
 - **Author:** Nishant Tiwari
-- **Updated:** 2026-12-14 12:08:19.000000000
+- **Updated:** 2026-12-15 15:45:03.000000000
+
+### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
+- **Change #:** 98477
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-15 12:53:37.000000000
+
+### [Event Logs: Fix toolbar button alignment](https://gerrit.openbmc.org/c/98478)
+- **Change #:** 98478
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-15 12:44:17.000000000
 
 ### [Fail CI if npm rewrites package-lock.json](https://gerrit.openbmc.org/c/95592)
 - **Change #:** 95592
