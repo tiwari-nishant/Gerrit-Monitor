@@ -1,5 +1,5 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-16 02:48:52 UTC
+**Generated:** 2026-12-16 17:47:33 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
 **Period:** 2026-12-14 to 2026-12-16 (2 days)
 **Total Changes:** 5
@@ -8,15 +8,15 @@
 
 ## 🔍 Open Changes Awaiting Review (5)
 
+### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
+- **Change #:** 97704
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-16 08:28:03.000000000
+
 ### [Lock table columns](https://gerrit.openbmc.org/c/94432)
 - **Change #:** 94432
 - **Author:** Vedangi Mittal
 - **Updated:** 2026-12-15 18:00:37.000000000
-
-### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
-- **Change #:** 97704
-- **Author:** Nishant Tiwari
-- **Updated:** 2026-12-15 15:45:03.000000000
 
 ### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
 - **Change #:** 98477
