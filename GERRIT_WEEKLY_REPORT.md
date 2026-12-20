@@ -1,8 +1,8 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-19 12:57:31 UTC
+**Generated:** 2026-12-20 13:03:30 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-17 to 2026-12-19 (2 days)
-**Total Changes:** 9
+**Period:** 2026-12-18 to 2026-12-20 (2 days)
+**Total Changes:** 8
 
 ---
 
@@ -20,7 +20,7 @@
 - **Changes:** +1 / -1 lines
 - **Updated:** 2026-12-18 17:42:33.000000000
 
-## 🔍 Open Changes Awaiting Review (7)
+## 🔍 Open Changes Awaiting Review (6)
 
 ### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
 - **Change #:** 94781
@@ -51,11 +51,6 @@
 - **Change #:** 97112
 - **Author:** meghan1006
 - **Updated:** 2026-12-18 09:03:19.000000000
-
-### [Network: Revert global network toggles when the save fails](https://gerrit.openbmc.org/c/97824)
-- **Change #:** 97824
-- **Author:** Nikhil Ashoka
-- **Updated:** 2026-12-17 18:26:11.000000000
 
 ---
 
