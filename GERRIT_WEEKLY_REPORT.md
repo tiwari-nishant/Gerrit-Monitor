@@ -1,56 +1,10 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-20 13:03:30 UTC
+**Generated:** 2026-12-21 16:39:37 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-18 to 2026-12-20 (2 days)
-**Total Changes:** 8
+**Period:** 2026-12-19 to 2026-12-21 (2 days)
+**Total Changes:** 0
 
 ---
-
-## ✅ Merged Changes (2)
-
-### [Fail CI if npm rewrites package-lock.json](https://gerrit.openbmc.org/c/95592)
-- **Change #:** 95592
-- **Author:** Jason Westover
-- **Changes:** +8 / -5 lines
-- **Updated:** 2026-12-18 19:00:59.000000000
-
-### [Security: Add noopener,noreferrer to SoL pop-out window](https://gerrit.openbmc.org/c/94726)
-- **Change #:** 94726
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Changes:** +1 / -1 lines
-- **Updated:** 2026-12-18 17:42:33.000000000
-
-## 🔍 Open Changes Awaiting Review (6)
-
-### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
-- **Change #:** 94781
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-18 16:09:28.000000000
-
-### [Remove unused Vue CLI and webpack dependencies](https://gerrit.openbmc.org/c/98383)
-- **Change #:** 98383
-- **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-18 15:58:22.000000000
-
-### [Event Logs: Fix toolbar button alignment](https://gerrit.openbmc.org/c/98478)
-- **Change #:** 98478
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-12-18 15:40:08.000000000
-
-### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
-- **Change #:** 98477
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-12-18 15:12:48.000000000
-
-### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
-- **Change #:** 97704
-- **Author:** Nishant Tiwari
-- **Updated:** 2026-12-18 12:52:46.000000000
-
-### [webui-vue: Fix EventLog attachment download](https://gerrit.openbmc.org/c/97112)
-- **Change #:** 97112
-- **Author:** meghan1006
-- **Updated:** 2026-12-18 09:03:19.000000000
 
 ---
 
