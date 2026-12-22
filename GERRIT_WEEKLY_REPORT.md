@@ -1,10 +1,40 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-21 16:39:37 UTC
+**Generated:** 2026-12-22 14:48:32 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-19 to 2026-12-21 (2 days)
-**Total Changes:** 0
+**Period:** 2026-12-20 to 2026-12-22 (2 days)
+**Total Changes:** 5
 
 ---
+
+## ✅ Merged Changes (1)
+
+### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
+- **Change #:** 97704
+- **Author:** Nishant Tiwari
+- **Changes:** +1193 / -205 lines
+- **Updated:** 2026-12-22 07:31:37.000000000
+
+## 🔍 Open Changes Awaiting Review (4)
+
+### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
+- **Change #:** 98477
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-22 10:12:55.000000000
+
+### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
+- **Change #:** 94781
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-22 06:07:02.000000000
+
+### [Remove unused Vue CLI and webpack dependencies](https://gerrit.openbmc.org/c/98383)
+- **Change #:** 98383
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-22 06:06:58.000000000
+
+### [Add AI PR review agent for webui-vue](https://gerrit.openbmc.org/c/93394)
+- **Change #:** 93394
+- **Author:** Aravinth Sri Krishna Raja Raghavan
+- **Updated:** 2026-12-22 06:06:54.000000000
 
 ---
 
