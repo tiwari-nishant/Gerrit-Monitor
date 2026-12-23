@@ -1,8 +1,8 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-22 14:48:32 UTC
+**Generated:** 2026-12-23 14:39:45 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-20 to 2026-12-22 (2 days)
-**Total Changes:** 5
+**Period:** 2026-12-21 to 2026-12-23 (2 days)
+**Total Changes:** 6
 
 ---
 
@@ -14,12 +14,17 @@
 - **Changes:** +1193 / -205 lines
 - **Updated:** 2026-12-22 07:31:37.000000000
 
-## 🔍 Open Changes Awaiting Review (4)
+## 🔍 Open Changes Awaiting Review (5)
 
 ### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
 - **Change #:** 98477
 - **Author:** Vedangi Mittal
-- **Updated:** 2026-12-22 10:12:55.000000000
+- **Updated:** 2026-12-23 06:31:17.000000000
+
+### [Lock table columns](https://gerrit.openbmc.org/c/94432)
+- **Change #:** 94432
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-22 19:14:24.000000000
 
 ### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
 - **Change #:** 94781
