@@ -1,12 +1,18 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-23 14:39:45 UTC
+**Generated:** 2026-12-24 14:39:42 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-21 to 2026-12-23 (2 days)
-**Total Changes:** 6
+**Period:** 2026-12-22 to 2026-12-24 (2 days)
+**Total Changes:** 7
 
 ---
 
-## ✅ Merged Changes (1)
+## ✅ Merged Changes (2)
+
+### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
+- **Change #:** 98477
+- **Author:** Vedangi Mittal
+- **Changes:** +67 / -19 lines
+- **Updated:** 2026-12-23 16:29:33.000000000
 
 ### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
 - **Change #:** 97704
@@ -16,10 +22,10 @@
 
 ## 🔍 Open Changes Awaiting Review (5)
 
-### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
-- **Change #:** 98477
+### [Use binary units for dump size display](https://gerrit.openbmc.org/c/98850)
+- **Change #:** 98850
 - **Author:** Vedangi Mittal
-- **Updated:** 2026-12-23 06:31:17.000000000
+- **Updated:** 2026-12-24 13:37:25.000000000
 
 ### [Lock table columns](https://gerrit.openbmc.org/c/94432)
 - **Change #:** 94432
