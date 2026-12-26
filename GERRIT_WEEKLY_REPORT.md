@@ -1,18 +1,10 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-25 14:31:52 UTC
+**Generated:** 2026-12-26 13:58:02 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-23 to 2026-12-25 (2 days)
-**Total Changes:** 2
+**Period:** 2026-12-24 to 2026-12-26 (2 days)
+**Total Changes:** 1
 
 ---
-
-## ✅ Merged Changes (1)
-
-### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
-- **Change #:** 98477
-- **Author:** Vedangi Mittal
-- **Changes:** +67 / -19 lines
-- **Updated:** 2026-12-23 16:29:33.000000000
 
 ## 🔍 Open Changes Awaiting Review (1)
 
