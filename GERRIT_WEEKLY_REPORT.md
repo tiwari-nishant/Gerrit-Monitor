@@ -1,17 +1,10 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2026-12-26 13:58:02 UTC
+**Generated:** 2026-12-27 14:15:05 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-24 to 2026-12-26 (2 days)
-**Total Changes:** 1
+**Period:** 2026-12-25 to 2026-12-27 (2 days)
+**Total Changes:** 0
 
 ---
-
-## 🔍 Open Changes Awaiting Review (1)
-
-### [Use binary units for dump size display](https://gerrit.openbmc.org/c/98850)
-- **Change #:** 98850
-- **Author:** Vedangi Mittal
-- **Updated:** 2026-12-24 13:37:25.000000000
 
 ---
 
