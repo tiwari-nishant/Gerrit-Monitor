@@ -1,17 +1,10 @@
 # 📊 Weekly Gerrit Activity Report
-**Generated:** 2027-01-01 15:37:25 UTC
+**Generated:** 2027-01-02 14:15:55 UTC
 **Project:** [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-30 to 2027-01-01 (2 days)
-**Total Changes:** 1
+**Period:** 2026-12-31 to 2027-01-02 (2 days)
+**Total Changes:** 0
 
 ---
-
-## 🔍 Open Changes Awaiting Review (1)
-
-### [webui-vue: Fix EventLog attachment download](https://gerrit.openbmc.org/c/97112)
-- **Change #:** 97112
-- **Author:** meghan1006
-- **Updated:** 2026-12-30 07:20:26.000000000
 
 ---
 
